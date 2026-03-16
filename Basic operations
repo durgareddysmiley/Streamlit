@@ -1,0 +1,157 @@
+1. TEXT / DISPLAY FUNCTIONS 
+
+These show content on the page.
+
+Functions to learn:
+
+st.title()
+st.header()
+st.subheader()
+st.write()
+st.markdown()
+
+Example 1
+
+st.title("Cricket Dashboard")
+st.header("Player Stats")
+
+Example 2
+
+st.write("Runs:", 80)
+
+Use these to display information.
+
+1. st.title()
+
+This creates the biggest heading on the page. It is usually used for the main app title.
+
+import streamlit as st
+
+st.title("Cricket Analytics Dashboard")
+
+Output on Page
+
+Cricket Analytics Dashboard
+
+Use it only once usually, because a page normally has one main title.
+
+2. st.header()
+
+This creates a second-level heading. Slightly smaller than title.
+
+import streamlit as st
+st.header("Batting Analysis")
+
+Output
+Batting Analysis
+
+Example structure:
+
+Title
+   Header
+       Content
+   Header
+       Content
+
+3. st.subheader()
+
+import streamlit as st
+st.subheader("Virat Kohli Stats")
+
+Output
+Virat Kohli Stats
+
+Typical structure:
+
+Title
+   Header
+       Subheader
+           Data
+
+4. st.write()
+
+This is the most flexible function in Streamlit.
+It can display:
+
+text
+numbers
+variables
+tables
+charts
+
+Code
+
+import streamlit as st
+st.write("Hello Streamlit")
+
+Output
+Hello Streamlit
+
+Example 2 (variables)
+runs = 85
+player = "Kohli"
+
+st.write(player, "scored", runs, "runs")
+
+Output
+Kohli scored 85 runs
+
+You will use st.write() a lot because it automatically detects data type.
+
+5. st.markdown()
+
+This is used when you want formatted text using Markdown syntax.
+
+Markdown allows:
+
+bold
+italic
+lists
+links
+code
+
+import streamlit as st
+st.markdown("**Virat Kohli** scored *85 runs* today")
+
+Output
+**Virat Kohli** This will present in bold  scored 85 runs today
+
+Example 2 (list)
+st.markdown("""
+### Top Batsmen
+- Kohli
+- Rohit
+- Gill
+""")
+
+Output
+
+Top Batsmen
+Kohli
+Rohit
+Gill
+
+Simple Full Example
+
+import streamlit as st
+
+st.title("Cricket Dashboard")
+
+Page Output Structure
+Cricket Dashboard
+
+Batting Analysis
+
+Virat Kohli
+
+Runs: 85
+
+Strike Rate: 145.3
+st.header("Batting Analysis")
+
+st.subheader("Virat Kohli")
+
+st.write("Runs:", 85)
+
+st.markdown("**Strike Rate:** 145.3")
+
